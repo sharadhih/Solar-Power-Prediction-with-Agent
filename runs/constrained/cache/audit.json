@@ -1,0 +1,16 @@
+{
+  "raw_rows": 30297,
+  "raw_cols": 24,
+  "daytime_rows": 13789,
+  "night_rows": 16508,
+  "sentinel_removed_daytime": 8,
+  "clean_daytime_rows": 13781,
+  "bad_timestamps": 0,
+  "dup_timestamps": 0,
+  "is_monotonic": true,
+  "non_numeric": {},
+  "time_min": "2024-09-29 23:22:01",
+  "time_max": "2024-10-20 20:21:44",
+  "daytime_regime_positive": 1662,
+  "daytime_regime_rate": 0.12053085793023424
+}
